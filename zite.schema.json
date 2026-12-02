@@ -1,0 +1,795 @@
+{
+  "tables": [
+    {
+      "id": "t7Q3kiNCxK9",
+      "sdkName": "quizSets",
+      "name": "Quiz Sets",
+      "primaryFieldId": "fc3S6EfaXmD",
+      "fields": [
+        {
+          "id": "fc3S6EfaXmD",
+          "sdkName": "title",
+          "definition": {
+            "name": "Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fjgG4U8NTmc",
+          "sdkName": "description",
+          "definition": {
+            "name": "Description",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f1iA7xprzrn",
+          "sdkName": "category",
+          "definition": {
+            "name": "Category",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "oXJA",
+                  "label": "Science",
+                  "color": "purple"
+                },
+                {
+                  "value": "x1Q6",
+                  "label": "Math",
+                  "color": "orange"
+                },
+                {
+                  "value": "pTdn",
+                  "label": "History",
+                  "color": "blue"
+                },
+                {
+                  "value": "2iFe",
+                  "label": "Games",
+                  "color": "gray"
+                },
+                {
+                  "value": "5PpE",
+                  "label": "Fun",
+                  "color": "red"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fmGi9n2Auvk",
+          "sdkName": "questionsJson",
+          "definition": {
+            "name": "Questions JSON",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fqf8i52LkUy",
+          "sdkName": "creator",
+          "definition": {
+            "name": "Creator",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "fiwsCjPBVrp",
+          "sdkName": "plays",
+          "definition": {
+            "name": "Plays",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "trsxbKNqNTp",
+      "sdkName": "playerProfiles",
+      "name": "Player Profiles",
+      "primaryFieldId": "fs3voPZsews",
+      "fields": [
+        {
+          "id": "fs3voPZsews",
+          "sdkName": "displayName",
+          "definition": {
+            "name": "Display Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fkV2Swgs6J3",
+          "sdkName": "player",
+          "definition": {
+            "name": "Player",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": true
+            }
+          }
+        },
+        {
+          "id": "fhsWXnn4hVY",
+          "sdkName": "coins",
+          "definition": {
+            "name": "Coins",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fdhWu86WDJD",
+          "sdkName": "avatarJson",
+          "definition": {
+            "name": "Avatar JSON",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f85e11Lyqck",
+          "sdkName": "ownedItemsJson",
+          "definition": {
+            "name": "Owned Items JSON",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f1E11abeCcf",
+          "sdkName": "gamesPlayed",
+          "definition": {
+            "name": "Games Played",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fkbf9c9ZUTh",
+          "sdkName": "bestScore",
+          "definition": {
+            "name": "Best Score",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fvzdLG6KJ27",
+          "sdkName": "obbyRunLevel",
+          "definition": {
+            "name": "Obby Run Level",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fosxV8vQVqc",
+          "sdkName": "obbyRunStarted",
+          "definition": {
+            "name": "Obby Run Started",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fssQshzH3fm",
+          "sdkName": "obbiesCompleted",
+          "definition": {
+            "name": "Obbies Completed",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fc4S4uwh4Zx",
+          "sdkName": "obbyCooldownsJson",
+          "definition": {
+            "name": "Obby Cooldowns JSON",
+            "type": "long_text",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "ts2UsXRXrHV",
+      "sdkName": "chatMessages",
+      "name": "Chat Messages",
+      "primaryFieldId": "fabfoH5FhvU",
+      "fields": [
+        {
+          "id": "fabfoH5FhvU",
+          "sdkName": "message",
+          "definition": {
+            "name": "Message",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "faPxrEGKtq9",
+          "sdkName": "sender",
+          "definition": {
+            "name": "Sender",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "fc7gZWdftjV",
+          "sdkName": "senderName",
+          "definition": {
+            "name": "Sender Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fmSwDD5fjRB",
+          "sdkName": "room",
+          "definition": {
+            "name": "Room",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f3ha6Wrepc4",
+          "sdkName": "sentAt",
+          "definition": {
+            "name": "Sent At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "t2WdFszNtvB",
+      "sdkName": "playerPresence",
+      "name": "Player Presence",
+      "primaryFieldId": "fciGAiys9AT",
+      "fields": [
+        {
+          "id": "fciGAiys9AT",
+          "sdkName": "displayName",
+          "definition": {
+            "name": "Display Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fq7RUc9uJkn",
+          "sdkName": "player",
+          "definition": {
+            "name": "Player",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": true
+            }
+          }
+        },
+        {
+          "id": "fqHexPHy8hX",
+          "sdkName": "room",
+          "definition": {
+            "name": "Room",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fc9sRaFbWbq",
+          "sdkName": "x",
+          "definition": {
+            "name": "X",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 1
+            }
+          }
+        },
+        {
+          "id": "faPgdazgvLr",
+          "sdkName": "y",
+          "definition": {
+            "name": "Y",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 1
+            }
+          }
+        },
+        {
+          "id": "fuD5KdjQB5B",
+          "sdkName": "avatarJson",
+          "definition": {
+            "name": "Avatar JSON",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fo5HSzhA9Ym",
+          "sdkName": "lastSeen",
+          "definition": {
+            "name": "Last Seen",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "f5ewUBwWmfF",
+          "sdkName": "z",
+          "definition": {
+            "name": "Z",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2
+            }
+          }
+        },
+        {
+          "id": "f6bDBFw6nSp",
+          "sdkName": "facing",
+          "definition": {
+            "name": "Facing",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tmRKi2BJFSE",
+      "sdkName": "customGames",
+      "name": "Custom Games",
+      "primaryFieldId": "f8XAoSY8yfx",
+      "fields": [
+        {
+          "id": "f8XAoSY8yfx",
+          "sdkName": "title",
+          "definition": {
+            "name": "Title",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fuNEobQHx4w",
+          "sdkName": "description",
+          "definition": {
+            "name": "Description",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fcN82TFgGcR",
+          "sdkName": "blocksJson",
+          "definition": {
+            "name": "Blocks JSON",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "ffQKyKv8owh",
+          "sdkName": "creator",
+          "definition": {
+            "name": "Creator",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "f7qEKHmndwj",
+          "sdkName": "creatorName",
+          "definition": {
+            "name": "Creator Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fwmvChS5zjB",
+          "sdkName": "published",
+          "definition": {
+            "name": "Published",
+            "type": "checkbox",
+            "template": {}
+          }
+        },
+        {
+          "id": "fjYhBQtXXwC",
+          "sdkName": "plays",
+          "definition": {
+            "name": "Plays",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "fjJMGC4qKsS",
+          "sdkName": "updated",
+          "definition": {
+            "name": "Updated",
+            "type": "updated_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tvfEputH3oA",
+      "sdkName": "customClothing",
+      "name": "Custom Clothing",
+      "primaryFieldId": "fi7uNWd5QwB",
+      "fields": [
+        {
+          "id": "fi7uNWd5QwB",
+          "sdkName": "name",
+          "definition": {
+            "name": "Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fqTupXjJ24j",
+          "sdkName": "clothingType",
+          "definition": {
+            "name": "Clothing Type",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "nBKc",
+                  "label": "Shirt",
+                  "color": "purple"
+                },
+                {
+                  "value": "qMTr",
+                  "label": "Pants",
+                  "color": "orange"
+                },
+                {
+                  "value": "pN5k",
+                  "label": "Accessory",
+                  "color": "blue"
+                },
+                {
+                  "value": "mJMU",
+                  "label": "Face",
+                  "color": "gray"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fqUWyNd85DG",
+          "sdkName": "designJson",
+          "definition": {
+            "name": "Design JSON",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fcdXtzbpZQi",
+          "sdkName": "creator",
+          "definition": {
+            "name": "Creator",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "ffeA2sZwYAG",
+          "sdkName": "creatorName",
+          "definition": {
+            "name": "Creator Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f3C7MCUFTyj",
+          "sdkName": "price",
+          "definition": {
+            "name": "Price",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        },
+        {
+          "id": "f5HoMrAqTZ9",
+          "sdkName": "sales",
+          "definition": {
+            "name": "Sales",
+            "type": "number",
+            "template": {
+              "numberFormat": "local",
+              "decimalPlaces": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tbTKuHjXDB8",
+      "sdkName": "hubAdmins",
+      "name": "Hub Admins",
+      "primaryFieldId": "fmytBFQ8KgQ",
+      "fields": [
+        {
+          "id": "fmytBFQ8KgQ",
+          "sdkName": "email",
+          "definition": {
+            "name": "Email",
+            "type": "email",
+            "template": {}
+          }
+        },
+        {
+          "id": "f72yVN3GUWC",
+          "sdkName": "note",
+          "definition": {
+            "name": "Note",
+            "type": "single_line_text",
+            "template": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "tcELYfk3TDi",
+      "sdkName": "moderationActions",
+      "name": "Moderation Actions",
+      "primaryFieldId": "fgofrpcm7Fy",
+      "fields": [
+        {
+          "id": "fgofrpcm7Fy",
+          "sdkName": "targetName",
+          "definition": {
+            "name": "Target Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f9obz7uS7xb",
+          "sdkName": "target",
+          "definition": {
+            "name": "Target",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "fokpbSpQqHJ",
+          "sdkName": "action",
+          "definition": {
+            "name": "Action",
+            "type": "single_select",
+            "template": {
+              "options": [
+                {
+                  "value": "8HJE",
+                  "label": "Jail",
+                  "color": "purple"
+                },
+                {
+                  "value": "esS1",
+                  "label": "Ban",
+                  "color": "orange"
+                }
+              ],
+              "disableColors": false
+            }
+          }
+        },
+        {
+          "id": "fgMGiEtJ6dj",
+          "sdkName": "until",
+          "definition": {
+            "name": "Until",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "f2pxEbmr5cK",
+          "sdkName": "reason",
+          "definition": {
+            "name": "Reason",
+            "type": "long_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fdXWEuKn9qk",
+          "sdkName": "moderator",
+          "definition": {
+            "name": "Moderator",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "fg64PtDshCV",
+          "sdkName": "created",
+          "definition": {
+            "name": "Created",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tbjLFVNW5Bi",
+      "sdkName": "announcements",
+      "name": "Announcements",
+      "primaryFieldId": "fwWE4chKqWS",
+      "fields": [
+        {
+          "id": "fwWE4chKqWS",
+          "sdkName": "message",
+          "definition": {
+            "name": "Message",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "fxo5YYBVLSq",
+          "sdkName": "senderName",
+          "definition": {
+            "name": "Sender Name",
+            "type": "single_line_text",
+            "template": {}
+          }
+        },
+        {
+          "id": "f85x7iM87qk",
+          "sdkName": "sender",
+          "definition": {
+            "name": "Sender",
+            "type": "user",
+            "template": {
+              "internalOnly": false,
+              "allowMultiple": false,
+              "deleteRowWhenUserDeleted": false
+            }
+          }
+        },
+        {
+          "id": "f6E6ZACFXJG",
+          "sdkName": "expiresAt",
+          "definition": {
+            "name": "Expires At",
+            "type": "datetime",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        },
+        {
+          "id": "fvL7aENrAXw",
+          "sdkName": "sentAt",
+          "definition": {
+            "name": "Sent At",
+            "type": "created_at",
+            "template": {
+              "timezone": "",
+              "dateFormat": "local",
+              "timeFormat": "12h",
+              "displayTimeZone": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

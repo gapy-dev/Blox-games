@@ -1,0 +1,12 @@
+{
+  "id": "23tptfne7i",
+  "accessMode": "external",
+  "authentication": {
+    "signup": "open",
+    "authenticationMethods": {
+      "emailSignIn": false,
+      "googleSignIn": true,
+      "sso": false
+    }
+  }
+}
